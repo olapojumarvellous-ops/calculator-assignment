@@ -114,3 +114,8 @@ To create an installable Android `.apk` package using EAS Build:
    ```
 
 The preview profile configured in [eas.json](file:///c:/Users/HP/Documents/calculator-assignment/calculator-app/eas.json) compiles directly to an `.apk` file instead of an `.aab` package, allowing you to install the app on Android devices directly for testing.
+
+## 📦 Download
+
+- [Android APK](https://github.com/olapojumarvellous-ops/calculator-assignment/releases/download/v1.0.0/application-479a2245-bac4-4835-91eb-37d8bbeb57b4.1.apk)  
+- [ios simulation file](https://github.com/olapojumarvellous-ops/calculator-assignment/releases/download/v1.0.0/application-ba796233-481a-4646-b0b1-a5d89b6b4bfc.tar.gz)
